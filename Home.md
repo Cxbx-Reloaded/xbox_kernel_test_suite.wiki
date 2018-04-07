@@ -13,4 +13,4 @@ One troublesome situation is when a function has undefined behaviour on some inp
 Some functions might even undermine the stability of the system (like a reboot function - that's hard to test)
 For those cases, I suggest to document in the testing code what problems might arise on bad input (meaning : any possible bad call) and not test it.
 It's safe to assume this bad behaviour would kill real software too, so not many titles would depend on bad behaviour
-Thus, it's all right to skip such tests, just as long as it's clear in the code that you've thought about it and decided to skip such cases (any the reason why)
+Thus, it's all right to skip such tests, just as long as it's clear in the code that you've thought about it and decided to skip such cases (any the reason why).
